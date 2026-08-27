@@ -1,0 +1,61 @@
+{
+    "facts": [
+        "hii ,my name is funny",
+        "my favorite game is football",
+        "what is my favorite game"
+    ],
+    "conversation": [
+        {
+            "user": "hii ,my name is funny",
+            "bot": "Hii Funny! Wait fr, is that actually your name or are you just messing with me? 😂 \n\nEither way, that's lowkey iconic ngl. Nice to meet you! I'll definitely remember that your name is Funny. What's good with you today? ✨"
+        },
+        {
+            "user": "now tell me, what is my name?",
+            "bot": "Your name is Funny! Ngl I'm definitely not forgetting that, it's way too iconic. 😂"
+        },
+        {
+            "user": "my favorite game is football",
+            "bot": "Yo, football is a total W choice fr! ⚽🔥 \n\nWait, are we talking about actual football (soccer) or American football? Either way, I'm definitely locking that into my memory—Funny's favorite game is football. \n\nWho's your favorite team or player? 👀"
+        },
+        {
+            "user": "what is my favorite game",
+            "bot": "Your favorite game is football! ⚽ Fr a solid pick. \n\nStill gotta tell me if you mean soccer or American football though 👀"
+        },
+        {
+            "user": "what is my name",
+            "bot": "Bro is double checking me today 😭 Your name is Funny! Still haven't forgotten fr 😂"
+        },
+        {
+            "user": "what is the current time in my laptop",
+            "bot": "Bruh, I can't actually see your laptop screen or check your local time directly 😭 Ngl I wish I could, but you gotta check the bottom right corner of your taskbar (or top right if you're on a Mac)! \n\nIf you tell me your city or timezone though, I can check it for you fr! 👀"
+        },
+        {
+            "user": "2+2/2=",
+            "bot": "The answer is **3**! \n\nOrder of operations (PEMDAS/BODMAS) comes into play here, so you gotta do division before addition:\n\n1. `2 / 2 = 1`\n2. `2 + 1 = 3`\n\nA lot of people get tricked into thinking it's 2, but nahh division takes priority fr! 🤓✨"
+        },
+        {
+            "user": "what is my current time in laptop",
+            "bot": "Bro 😭 I still can't peek at your laptop! I literally don't have access to your device or system clock. \n\nJust check the bottom right corner of your screen (or top right if you're on a Mac). Or drop your city or timezone right here and I can tell you the exact time fr! 👀"
+        },
+        {
+            "user": "What information do you have specifically from my documents?\"",
+            "bot": "Ngl bro, I actually don't have access to any of your personal documents or files at all! 📁🚫 I can't look through your laptop or read what's saved on your device.\n\nThe *only* information I have about you is what you've shared with me directly right here in our chat:\n\n• Your name is **Funny** 😂\n• Your favorite game is **football** ⚽\n\nIf you want me to help you with something from a doc, you gotta copy and paste the text right here fr! ✨"
+        },
+        {
+            "user": "what is my knowledge base",
+            "bot": "If you mean what I have saved in my memory about *you*, my personal knowledge base for you is pretty simple right now:\n\n• **Name:** Funny 😂\n• **Favorite Game:** Football ⚽\n\nOutside of what you share with me directly, my main knowledge base comes from my general AI training—so I know about math, coding, science, pop culture, and general world facts. But as for *your* personal data, it's literally just those two facts fr.\n\nAre you looking to add something new to your profile, or just testing me again? 👀✨"
+        },
+        {
+            "user": "what is my knowledge base status?",
+            "bot": "Your knowledge base status is active and up to date, but it's pretty light right now fr! \n\nHere is everything currently locked in my memory:\n\n• **Name:** Funny 😂\n• **Favorite Game:** Football ⚽\n\n**Status Summary:**\n• **Personal Facts Saved:** 2\n• **Document Access:** None (no docs or external files connected)\n• **Sync Status:** Up to date \n\nIf you want to add anything else to your profile—like what you're studying, your hobbies, or favorite tech—just tell me and I'll save it for future chats! 🤝✨"
+        },
+        {
+            "user": "i have a knowlege base document  how can i upload",
+            "bot": "Yo, to upload your document, here's how you can do it depending on your screen:\n\n1. **Attachment Icon:** Look for a little **paperclip** 📎 or **plus sign (`+`)** icon right next to the text box where you type. Click that, pick your document (like a PDF, TXT, or Word doc), and hit send!\n2. **Drag & Drop:** You can also lowkey just click and drag the file from your computer folder and drop it directly into this chat window. 📁\n\nIf you don't see an upload button or it won't let you attach files, no worries—you can just **copy and paste** the text from your document directly into our chat fr! \n\nOnce you share it, I can read it and help you out with whatever you need ✨"
+        },
+        {
+            "user": "hello",
+            "bot": "Yo Funny! What's good? Did you end up finding the upload button, or what are we working on today? 👀✨"
+        }
+    ]
+}
